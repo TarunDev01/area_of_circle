@@ -1,0 +1,4 @@
+FROM puthon3.12
+WORKDIR / APP
+COPY area.py .
+CMD ["python".area.py]
